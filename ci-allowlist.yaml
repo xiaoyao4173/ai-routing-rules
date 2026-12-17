@@ -1,0 +1,17 @@
+# =====================================================================
+# CI Controlled Subdomain Allowlist (Default: empty)
+# =====================================================================
+# Purpose:
+#   Only for explicitly approved pure-static high-bandwidth subdomains in
+#   airport-fast.yaml that sit beneath a broader parent domain in isp-strict.yaml.
+#
+# Hard Security Guardrail:
+#   Domains under core high-risk locked domains (Anthropic/Claude, OpenAI/ChatGPT,
+#   Stripe, Cloudflare, Arkose/FunCaptcha, Auth0, hCaptcha, reCAPTCHA) are
+#   PERMANENTLY BLOCKED by scripts/validate_rules.py even if listed here.
+#
+# Example:
+# allowed_airport_fast_subdomains:
+#   - '+.dl.example.org'
+
+allowed_airport_fast_subdomains: []

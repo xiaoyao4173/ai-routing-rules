@@ -1,0 +1,86 @@
+payload:
+  # --- Claude / Anthropic ---
+  - '+.anthropic.com'
+  - '+.claude.ai'
+  - '+.claude.com'
+  - '+.claudeusercontent.com'
+  - '+.clau.de'
+
+  # --- OpenAI / ChatGPT / Sora ---
+  - '+.openai.com'
+  - '+.chatgpt.com'
+  - '+.oaistatic.com'
+  - '+.oaiusercontent.com'
+  - '+.sora.com'
+
+  # --- Google（含 .google 顶级域与 withgoogle.com，覆盖 Labs / Flow / NotebookLM） ---
+  - '+.google'
+  - '+.google.com'
+  - '+.googleapis.com'
+  - '+.gstatic.com'
+  - '+.googleusercontent.com'
+  - '+.withgoogle.com'
+  - '+.deepmind.com'
+  - '+.g.co'
+  - '+.goo.gl'
+  - '+.appspot.com'
+  - '+.firebaseapp.com'
+  - '+.web.app'
+
+  # --- Cloudflare 全系（防 Turnstile / 边缘检测与正文出口分裂） ---
+  - '+.cloudflare.com'
+  - '+.cloudflareinsights.com'
+  - '+.cloudflareclient.com'
+
+  # --- 人机验证与身份鉴权防分裂 ---
+  - '+.arkoselabs.com'
+  - '+.funcaptcha.com'
+  - '+.auth0.com'
+  - '+.hcaptcha.com'
+  - '+.recaptcha.net'
+
+  # --- 支付网关（严禁降级回共享机场） ---
+  - '+.stripe.com'
+  - '+.stripe.network'
+
+  # --- 其他高风控 AI 与海外生产力社区 ---
+  - '+.perplexity.ai'
+  - '+.pplx.ai'
+  - '+.cursor.sh'
+  - '+.cursor.com'
+  - '+.cursorapi.com'
+  - '+.anysphere.inc'
+  - '+.x.ai'
+  - '+.grok.com'
+  - '+.midjourney.com'
+  - '+.githubcopilot.com'
+  - '+.copilot.github.com'
+  - '+.linkedin.com'
+  - '+.licdn.com'
+  - '+.reddit.com'
+  - '+.redd.it'
+  - '+.redditstatic.com'
+  - '+.redditmedia.com'
+  - '+.x.com'
+  - '+.twitter.com'
+  - '+.twimg.com'
+  - '+.t.co'
+
+  # --- 常用 IP / 指纹检测站（保证验收时检测与实战完全同源） ---
+  - '+.ipinfo.io'
+  - '+.ipapi.co'
+  - '+.ip-api.com'
+  - '+.ipgeolocation.io'
+  - '+.ipify.org'
+  - '+.ipleak.net'
+  - '+.browserleaks.com'
+  - '+.whoer.net'
+  - '+.scamalytics.com'
+  - '+.ping0.cc'
+  - '+.ifconfig.me'
+  - '+.icanhazip.com'
+  - '+.whatismyipaddress.com'
+  - '+.checkip.amazonaws.com'
+  - '+.db-ip.com'
+  - '+.maxmind.com'
+  - '+.ident.me'

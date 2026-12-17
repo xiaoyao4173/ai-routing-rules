@@ -1,0 +1,41 @@
+payload:
+  # --- YouTube & 流媒体视频流（必须排在 isp-strict 之前截流） ---
+  - '+.youtube.com'
+  - '+.youtu.be'
+  - '+.yt.be'
+  - '+.ytimg.com'
+  - '+.googlevideo.com'
+  - '+.ggpht.com'
+  - '+.youtube-nocookie.com'
+
+  # --- Netflix ---
+  - '+.netflix.com'
+  - '+.netflix.net'
+  - '+.nflxvideo.net'
+  - '+.nflximg.net'
+  - '+.nflxso.net'
+  - '+.nflxext.com'
+
+  # --- Discord ---
+  - '+.discord.com'
+  - '+.discord.gg'
+  - '+.discordapp.com'
+  - '+.discordapp.net'
+  - '+.discord.media'
+  - '+.discordcdn.com'
+
+  # --- Steam ---
+  - '+.steampowered.com'
+  - '+.steamcommunity.com'
+  - '+.steamstatic.com'
+  - '+.steamcontent.com'
+  - '+.steamgames.com'
+  - '+.steamserver.net'
+
+  # --- 其他大流量影音与发布资产下载 ---
+  - '+.twitch.tv'
+  - '+.ttvnw.net'
+  - '+.spotify.com'
+  - '+.scdn.co'
+  - '+.objects.githubusercontent.com'
+  - '+.release-assets.githubusercontent.com'
